@@ -1,0 +1,19 @@
+{
+  "name": "node-weather-cli",
+  "version": "1.0.0",
+  "description": "A simple Node.js CLI app that fetches and displays current weather for a city",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "weather",
+    "cli",
+    "node",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT"
+}
